@@ -72,6 +72,8 @@ vim.keymap.set('n', '<Leader>tn', 'gt', { noremap = true, silent = true, desc = 
 vim.keymap.set('n', '<Leader>tp', 'gT', { noremap = true, silent = true, desc = 'Previous tab' })
 vim.keymap.set('n', '<Leader>tc', ':tabclose<CR>', { noremap = true, silent = true, desc = 'Close current tab' })
 
+vim.keymap.set("t", "<M-Esc>", [[<C-\><C-n>]], { noremap = true, silent = true, desc = 'Exit terminal mode' })
+
 -- Go to tab x (1-9 and 0)
 for i = 1, 9 do
 	vim.keymap.set('n', '<Leader>t' .. i, function()
