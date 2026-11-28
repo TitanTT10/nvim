@@ -68,11 +68,18 @@ vim.keymap.set('n', '<Leader>tt', function()
 	})
 end, { desc = 'New tab', silent = true })
 ]]
+
+-- Terminal mode keybinds
+vim.keymap.set("t", '<M-Esc>', [[<C-\><C-n>]], { noremap = true, silent = true, desc = 'Exit terminal mode' })
+vim.keymap.set('t', '<M-C-W>h', [[<C-\><C-n>h]], { noremap = true, silent = true, desc = 'TODO' })
+vim.keymap.set('t', '<M-C-W>j', [[<C-\><C-n>j]], { noremap = true, silent = true, desc = 'TODO' })
+vim.keymap.set('t', '<M-C-W>k', [[<C-\><C-n>k]], { noremap = true, silent = true, desc = 'TODO' })
+vim.keymap.set('t', '<M-C-W>l', [[<C-\><C-n>l]], { noremap = true, silent = true, desc = 'TODO' })
+
+-- Tab related keybinds
 vim.keymap.set('n', '<Leader>tn', 'gt', { noremap = true, silent = true, desc = 'Next tab' })
 vim.keymap.set('n', '<Leader>tp', 'gT', { noremap = true, silent = true, desc = 'Previous tab' })
 vim.keymap.set('n', '<Leader>tc', ':tabclose<CR>', { noremap = true, silent = true, desc = 'Close current tab' })
-
-vim.keymap.set("t", "<M-Esc>", [[<C-\><C-n>]], { noremap = true, silent = true, desc = 'Exit terminal mode' })
 
 -- Go to tab x (1-9 and 0)
 for i = 1, 9 do
