@@ -35,11 +35,6 @@ vim.opt.shiftwidth = 4
 -- Set Unix line endings ('\n' instead of '\r\n')
 vim.opt.fileformat = 'unix'
 
-vim.api.nvim_create_autocmd({ 'BufRead', 'BufNewFile' }, {
-	pattern = '*',
-	command = 'setlocal fileformat=unix',
-})
-
 -- ### netrw settings ###
 vim.g.netrw_banner = 0
 vim.g.netrw_liststyle = 0
@@ -71,10 +66,10 @@ end, { desc = 'New tab', silent = true })
 
 -- Terminal mode keybinds
 vim.keymap.set("t", '<M-Esc>', [[<C-\><C-n>]], { noremap = true, silent = true, desc = 'Exit terminal mode' })
-vim.keymap.set('t', '<M-C-W>h', [[<C-\><C-n>h]], { noremap = true, silent = true, desc = 'TODO' })
-vim.keymap.set('t', '<M-C-W>j', [[<C-\><C-n>j]], { noremap = true, silent = true, desc = 'TODO' })
-vim.keymap.set('t', '<M-C-W>k', [[<C-\><C-n>k]], { noremap = true, silent = true, desc = 'TODO' })
-vim.keymap.set('t', '<M-C-W>l', [[<C-\><C-n>l]], { noremap = true, silent = true, desc = 'TODO' })
+vim.keymap.set('t', '<M-C-W>h', [[<C-\><C-n><C-w>h]], { noremap = true, silent = true, desc = 'Exit terminal mode and go to left window' })
+vim.keymap.set('t', '<M-C-W>j', [[<C-\><C-n><C-w>j]], { noremap = true, silent = true, desc = 'Exit terminal mode and go to window below' })
+vim.keymap.set('t', '<M-C-W>k', [[<C-\><C-n><C-w>k]], { noremap = true, silent = true, desc = 'Exit terminal mode and go to window above' })
+vim.keymap.set('t', '<M-C-W>l', [[<C-\><C-n><C-w>l]], { noremap = true, silent = true, desc = 'Exit terminal mode and go to right window' })
 
 -- Tab related keybinds
 vim.keymap.set('n', '<Leader>tn', 'gt', { noremap = true, silent = true, desc = 'Next tab' })
