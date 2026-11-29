@@ -6,3 +6,4 @@ This is my Neovim setup.
 
 Parts of this configuration use code from external sources.
 See [`CREDITS.md`](CREDITS.md) for details.
+
