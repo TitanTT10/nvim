@@ -41,7 +41,7 @@ local added, add_error = pcall(vim.pack.add, {
 	gh('mason-org/mason-lspconfig.nvim'),
 
 	-- fuzzy finder
-	{ src = gh('nvim-telescope/telescope.nvim'), version = 'stable' },
+	{ src = gh('nvim-telescope/telescope.nvim'), version = 'v0.2.2' },
 	gh('nvim-telescope/telescope-fzf-native.nvim'), -- needs `make`
 	gh('nvim-telescope/telescope-ui-select.nvim'),
 	gh('nvim-lua/plenary.nvim'),                 -- used by telescope and lazygit
