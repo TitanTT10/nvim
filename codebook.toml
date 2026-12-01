@@ -1,4 +1,5 @@
 words = [
+    "autoindent",
     "bdelete",
     "bufnr",
     "enew",
@@ -14,8 +15,12 @@ words = [
     "noremap",
     "nvim",
     "relativenumber",
+    "scrolloff",
     "setlocal",
     "shiftwidth",
+    "sidescrolloff",
+    "smartcase",
+    "smartindent",
     "softtabstop",
     "tabclose",
     "tabedit",

@@ -1,12 +1,10 @@
--- Enable inlay hints globally
-vim.lsp.inlay_hint.enable(true)
+vim.lsp.inlay_hint.enable(true) -- Enable inlay hints globally
 
 -- Diagnostic configuration
 local severity = vim.diagnostic.severity
-
 vim.diagnostic.config({
 	virtual_text = {
-		source = 'always', -- Or 'if_many'
+		source = true, -- Or 'if_many'
 		prefix = '◆', -- Could be ■, ▎, x, ●, ▶, ◆, ✕
 	},
 	severity_sort = true,
