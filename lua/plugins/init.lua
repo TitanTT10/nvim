@@ -1,4 +1,3 @@
-
 local function gh(repo)
 	return 'https://github.com/' .. repo
 end
@@ -71,12 +70,12 @@ end
 
 -- ### plugin setup ###
 local modules = {
-	'colorscheme', -- first, so that later plugins see its highlight groups
-	'autocomplete',
+	'rose-pine', -- first, so that later plugins see its highlight groups
+	'blink',
 	'mason',
 	'telescope',
-	'code-folding',
-	'greeter',
+	'ufo',
+	'alpha',
 	'lualine',
 	'highlight-colors',
 	'lazygit',
