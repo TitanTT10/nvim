@@ -7,7 +7,7 @@ vim.opt.number = true         -- turn on line numbers
 vim.opt.relativenumber = true --
 vim.opt.scrolloff = 5         -- start scrolling before the cursor reaches the edge of the window
 vim.opt.sidescrolloff = 3
-vim.opt.cursorline = true     -- highlight current line
+vim.opt.cursorline = false    -- highlight current line
 
 -- set std indentation
 vim.opt.expandtab = true
